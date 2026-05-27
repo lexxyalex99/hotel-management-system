@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Management System",
+  "description": "An elegant and responsive full-stack Hotel Management System with real-time room availability, automated guest check-in, interactive billing, and downloadable reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
